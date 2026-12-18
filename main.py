@@ -1,4 +1,4 @@
-"""Maze shortest path: bidirectional BFS, one level at a time.
+"""Maze shortest-path solver: bidirectional BFS expanding the smaller frontier.
 
 Each maze is padded with a wall border into a flat bytearray, so a
 step is +-1 or +-width with no bounds checks and no row wrap. The
