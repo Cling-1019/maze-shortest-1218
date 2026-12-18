@@ -24,8 +24,8 @@ def solve(rows):
         if e >= 0:
             goal = base + 1 + e
     grid += b"#" * w
-    dist_a = [-1] * len(grid)
-    dist_b = [-1] * len(grid)
+    dist_a = [-1] * len(grid)  # distance from the start frontier
+    dist_b = [-1] * len(grid)  # distance from the goal frontier
     dist_a[start] = 0
     dist_b[goal] = 0
     front_a = [start]
